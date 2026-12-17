@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="prayekt 1"/>
+        <attribute name="authors" value="hesh kim kirmesin"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 03:35:05 "/>
+        <attribute name="created" value="aGVzaCBraW0ga2lybWVzaW47REVTS1RPUC1OM1BMSzJCOzIwMjYtMTItMTc7IjAzOjAwOjAwICI7MzkxMw=="/>
+        <attribute name="edited" value="aGVzaCBraW0ga2lybWVzaW47REVTS1RPUC1OM1BMSzJCOzIwMjYtMTItMTc7IjAzOjM1OjA1ICI7MTs0MDM0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Integer" array="False" size=""/>
+            <declare name="c" type="String" array="False" size=""/>
+            <while expression="true">
+                <declare name="kobiyme, i" type="Integer" array="False" size=""/>
+                <assign variable="kobiyme" expression="1"/>
+                <output expression="&quot;1-sandi kiritin&quot;" newline="True"/>
+                <input variable="a"/>
+                <output expression="&quot;2-sandi kiritin&quot;" newline="True"/>
+                <input variable="b"/>
+                <output expression="&quot;belgini kiritin:&quot;" newline="True"/>
+                <input variable="c"/>
+                <if expression="c==&quot;*&quot;">
+                    <then>
+                        <output expression="a*b" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="c==&quot;/&quot;">
+                            <then>
+                                <output expression="a/b" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="c==&quot;%&quot;">
+                                    <then>
+                                        <output expression="a/100*b" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="c==&quot;*&quot;">
+                                            <then>
+                                                <for variable="i" start="1" end="b" direction="inc" step="1">
+                                                    <assign variable="kobiyme" expression="kobiyme*a"/>
+                                                </for>
+                                                <output expression="kobiyme" newline="True"/>
+                                            </then>
+                                            <else>
+                                                <if expression="c==&quot;+&quot;">
+                                                    <then>
+                                                        <output expression="a+b" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <output expression="a-b" newline="True"/>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
